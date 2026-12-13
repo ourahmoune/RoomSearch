@@ -20,9 +20,8 @@ import re
 #   3. Une fois les résultats affichés, copie l'URL complète dans la barre d'adresse
 #   4. Colle-la ci-dessous avec un nom de ton choix comme clé
 RECHERCHES = {
-    # "Tulle": "https://trouverunlogement.lescrous.fr/tools/47/search?bounds=1.7227855_45.2977832_1.809914_45.2392163&locationName=Tulle+%2819000%29",
-    "Poitiers": "https://trouverunlogement.lescrous.fr/tools/48/search?bounds=0.2911332_46.6270136_0.4516769_46.5422279&locationName=Poitiers+%2886000%29",
-    # "Poitiers": "https://trouverunlogement.lescrous.fr/tools/47/search?bounds=...&locationName=Poitiers...",
+    # "Poitiers": "https://trouverunlogement.lescrous.fr/tools/48/search?bounds=0.2911332_46.6270136_0.4516769_46.5422279&locationName=Poitiers+%2886000%29",
+    "Perpignan": "https://trouverunlogement.lescrous.fr/tools/48/search?bounds=2.8265889_42.7488722_2.9825668_42.6492606&locationName=Perpignan"
 }
 
 EMAIL = os.getenv("EMAIL")
