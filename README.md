@@ -1,4 +1,4 @@
-# 🏠 CROUS Paris Monitor - Surveillance Automatique
+# 🏠 CROUS Monitor - Surveillance Automatique
 
 Bot qui surveille automatiquement les nouvelles offres de logement CROUS à Paris et t'envoie un email dès qu'une nouvelle offre apparaît.
 
