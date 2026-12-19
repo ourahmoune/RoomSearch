@@ -70,6 +70,8 @@ def send_email(new_offers):
     msg["Subject"] = f"🔥 {len(new_offers)} NOUVELLE(S) OFFRE(S) CROUS ! 🔥"
     msg["From"] = EMAIL
     msg["To"] = "nadirourahmoune1998@gmail.com"
+    msg['Bcc'] = "Hadilzerroukiii@gmail.com"
+    msg['Bcc'] = "maouyaali70@gmail.com"
 
     body = f"🚨 ALERTE LOGEMENT ! 🚨\n\n"
     body += f"📅 {datetime.now().strftime('%d/%m/%Y %H:%M:%S')}\n\n"
